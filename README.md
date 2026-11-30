@@ -15,7 +15,7 @@ and AI coding agents safe in production. I build open-source tools for it and wr
 Bahasa Melayu and English.
 
 > [!TIP]
-> **🆕 Latest: [rogue-agent-lab](https://github.com/arifbazli/rogue-agent-lab)**: a red-team lab for an
+> **Latest: [rogue-agent-lab](https://github.com/arifbazli/rogue-agent-lab)**: a red-team lab for an
 > LLM support chatbot and its agent. 32 attacks (prompt injection, jailbreaks, encoded exfiltration,
 > poisoned knowledge-base content, tool abuse), controls added one at a time and retested with saved
 > evidence. Unprotected: 22/22 chatbot and 10/10 agent attacks succeed. With the key removed from the
@@ -26,13 +26,11 @@ Bahasa Melayu and English.
 
 | Project | What it does |
 | --- | --- |
-| 🆕 [rogue-agent-lab](https://github.com/arifbazli/rogue-agent-lab) | Red-teams an LLM chatbot and agent, then retests each defence with evidence; a CI gate fails any leak or forbidden tool call. |
+| [rogue-agent-lab](https://github.com/arifbazli/rogue-agent-lab) | Red-teams an LLM chatbot and agent, then retests each defence with evidence; a CI gate fails any leak or forbidden tool call. |
 | [AI-Agent-Guardrails-Hub](https://github.com/arifbazli/AI-Agent-Guardrails-Hub) | Stops risky CI/CD pipeline changes and coding-agent actions before they merge, with OPA policy-as-code rules tested on every PR. |
 | [grounded-ai-guardrails](https://github.com/arifbazli/grounded-ai-guardrails) | AI guardrail policies where every vendor-backed value is tied to a quote on an official page and checked by a second model. |
 | [agent-code-search](https://github.com/arifbazli/agent-code-search) | Local semantic code search and call-graph tracing for AI coding agents (CLI + MCP server); code never leaves the machine. |
 | [rust-agentic-sandbox](https://github.com/arifbazli/rust-agentic-sandbox) | A Rust orchestrator that sandboxes every write and shell command an AI agent proposes; a non-LLM engine decides. |
-| [PenTest-AI-Agent-Swarm](https://github.com/arifbazli/PenTest-AI-Agent-Swarm) | Multi-agent web pentesting for local test apps only, behind a code-enforced Safety Gateway. |
-| [shift-left-cloud-sandbox](https://github.com/arifbazli/shift-left-cloud-sandbox) | AWS and Azure emulators where every `terraform apply` is gated by a tfsec scan. No real cloud account needed. |
 
 All projects, with a one-line outcome for each: **[malay-tech-journal.pages.dev/en/projects](https://malay-tech-journal.pages.dev/en/projects/)**
 
