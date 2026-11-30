@@ -22,7 +22,7 @@ Bahasa Melayu and English.
 | [AI-Agent-Guardrails-Hub](https://github.com/arifbazli/AI-Agent-Guardrails-Hub) | Stops risky CI/CD pipeline changes and coding-agent actions before they merge, with OPA policy-as-code rules tested on every PR. |
 | [grounded-ai-guardrails](https://github.com/arifbazli/grounded-ai-guardrails) | AI guardrail policies where every vendor-backed value is tied to a quote on an official page and checked by a second model. |
 | [agent-code-search](https://github.com/arifbazli/agent-code-search) | Local semantic code search and call-graph tracing for AI coding agents (CLI + MCP server); code never leaves the machine. |
-| [rust-agentic-sandbox](https://github.com/arifbazli/rust-agentic-sandbox) | A Rust orchestrator that sandboxes every write and shell command an AI agent proposes; a non-LLM engine decides. |
+| [PenTest-AI-Agent-Swarm](https://github.com/arifbazli/PenTest-AI-Agent-Swarm) | Multi-agent web pentesting for local test apps only, behind a code-enforced Safety Gateway. |
 
 All projects, with a one-line outcome for each: **[malay-tech-journal.pages.dev/en/projects](https://malay-tech-journal.pages.dev/en/projects/)**
 
