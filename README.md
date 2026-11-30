@@ -14,14 +14,6 @@ I work on **cloud security and AI guardrails**: how to keep cloud workloads, LLM
 and AI coding agents safe in production. I build open-source tools for it and write about it in
 Bahasa Melayu and English.
 
-> [!TIP]
-> **Latest: [rogue-agent-lab](https://github.com/arifbazli/rogue-agent-lab)**: a red-team lab for an
-> LLM support chatbot and its agent. 32 attacks (prompt injection, jailbreaks, encoded exfiltration,
-> poisoned knowledge-base content, tool abuse), controls added one at a time and retested with saved
-> evidence. Unprotected: 22/22 chatbot and 10/10 agent attacks succeed. With the key removed from the
-> prompt and a fail-closed tool gate: 0/22 and 0/10, gated in GitHub Actions on every change.
-> Mapped to OWASP LLM 2025, OWASP Agentic 2026 and MITRE ATLAS.
-
 ### 🚀 Featured projects
 
 | Project | What it does |
