@@ -36,10 +36,9 @@ All projects, with a one-line outcome for each: **[malay-tech-journal.pages.dev/
 ### 🧰 Toolbox
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![OPA](https://img.shields.io/badge/OPA-Rego-7D9199?logo=openpolicyagent&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E)
-![Azure](https://img.shields.io/badge/Azure-0078D4)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-server-111827)
