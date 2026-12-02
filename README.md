@@ -19,6 +19,7 @@ Bahasa Melayu and English.
 | Project | What it does |
 | --- | --- |
 | [rogue-agent-lab](https://github.com/arifbazli/rogue-agent-lab) | Red-teams an LLM chatbot and agent, then retests each defence with evidence; a CI gate fails any leak or forbidden tool call. |
+| [iac-security-gate-lab](https://github.com/arifbazli/iac-security-gate-lab) | Terraform for AWS and Azure must pass a tfsec security gate before it is applied, only ever to local emulators; CI proves the gate blocks HIGH/CRITICAL misconfigs. |
 | [AI-Agent-Guardrails-Hub](https://github.com/arifbazli/AI-Agent-Guardrails-Hub) | Stops risky CI/CD pipeline changes and coding-agent actions before they merge, with OPA policy-as-code rules tested on every PR. |
 | [grounded-ai-guardrails](https://github.com/arifbazli/grounded-ai-guardrails) | AI guardrail policies where every vendor-backed value is tied to a quote on an official page and checked by a second model. |
 | [agent-code-search](https://github.com/arifbazli/agent-code-search) | Local semantic code search and call-graph tracing for AI coding agents (CLI + MCP server); code never leaves the machine. |
@@ -40,5 +41,6 @@ All projects, with a one-line outcome for each: **[malay-tech-journal.pages.dev/
 ![OPA](https://img.shields.io/badge/OPA-Rego-7D9199?logo=openpolicyagent&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-server-111827)
