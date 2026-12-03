@@ -2,7 +2,7 @@
 
 <img width="100%" alt="Arif Bazli" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8250df&height=200&section=header&text=Arif%20Bazli&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Cloud%20Posture%20%C2%B7%20AppSec%20%C2%B7%20AI%20Sec%20%C2%B7%20DevSecOps&descSize=18&descAlignY=58&animation=fadeIn">
 
-<a href="https://github.com/arifbazli"><img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Keeping+cloud+workloads+safe+in+production;Guardrails+for+LLM+apps+and+AI+coding+agents;Open-source+tools+%C2%B7+writing+in+Malay+%26+English"></a>
+<a href="https://github.com/arifbazli"><img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Cloud+security+posture%3A+CSPM;Application+%26+AI+security+posture%3A+ASPM+%C2%B7+AI-SPM;DevSecOps+with+policy+as+code"></a>
 
 <p>
   <a href="https://www.linkedin.com/in/muhammad-arif-bazli-abu-bakar-9aa605171"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Muhammad%20Arif%20Bazli-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgPjxwYXRoIGQ9Ik0xMiAxMmguMDEiIC8+PHBhdGggZD0iTTE2IDZWNGEyIDIgMCAwIDAtMi0yaC00YTIgMiAwIDAgMC0yIDJ2MiIgLz48cGF0aCBkPSJNMjIgMTNhMTguMTUgMTguMTUgMCAwIDEtMjAgMCIgLz48cmVjdCB3aWR0aD0iMjAiIGhlaWdodD0iMTQiIHg9IjIiIHk9IjYiIHJ4PSIyIiAvPjwvc3ZnPg=="></a>
