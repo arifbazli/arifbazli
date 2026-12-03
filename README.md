@@ -1,20 +1,33 @@
 <div align="center">
 
-# Hi, I'm Arif Bazli 👋
+<img width="100%" alt="Arif Bazli" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8250df&height=200&section=header&text=Arif%20Bazli&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Cloud%20security%20%C2%B7%20AI%20guardrails%20%C2%B7%20Agentic%20AI%20security&descSize=18&descAlignY=58&animation=fadeIn">
 
-**Cloud security · AI guardrails · Agentic AI security**
+<a href="https://github.com/arifbazli"><img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Keeping+cloud+workloads+safe+in+production;Guardrails+for+LLM+apps+and+AI+coding+agents;Open-source+tools+%C2%B7+writing+in+Malay+%26+English"></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Arif%20Bazli-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muhammad-arif-bazli-abu-bakar-9aa605171)
-[![Malay Tech Journal](https://img.shields.io/badge/Writing-Malay%20Tech%20Journal-111827?style=for-the-badge)](https://malay-tech-journal.pages.dev)
-![Malaysia](https://img.shields.io/badge/📍-Malaysia-CC0001?style=for-the-badge)
+<p>
+  <a href="https://www.linkedin.com/in/muhammad-arif-bazli-abu-bakar-9aa605171"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Muhammad%20Arif%20Bazli-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgPjxwYXRoIGQ9Ik0xMiAxMmguMDEiIC8+PHBhdGggZD0iTTE2IDZWNGEyIDIgMCAwIDAtMi0yaC00YTIgMiAwIDAgMC0yIDJ2MiIgLz48cGF0aCBkPSJNMjIgMTNhMTguMTUgMTguMTUgMCAwIDEtMjAgMCIgLz48cmVjdCB3aWR0aD0iMjAiIGhlaWdodD0iMTQiIHg9IjIiIHk9IjYiIHJ4PSIyIiAvPjwvc3ZnPg=="></a>
+  <a href="https://malay-tech-journal.pages.dev"><img alt="Malay Tech Journal" src="https://img.shields.io/badge/Writing-Malay%20Tech%20Journal-111827?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgPjxwYXRoIGQ9Ik0xMyAyMWg4IiAvPjxwYXRoIGQ9Ik0yMS4xNzQgNi44MTJhMSAxIDAgMCAwLTMuOTg2LTMuOTg3TDMuODQyIDE2LjE3NGEyIDIgMCAwIDAtLjUuODNsLTEuMzIxIDQuMzUyYS41LjUgMCAwIDAgLjYyMy42MjJsNC4zNTMtMS4zMmEyIDIgMCAwIDAgLjgzLS40OTd6IiAvPjwvc3ZnPg=="></a>
+  <img alt="Malaysia" src="https://img.shields.io/badge/Based%20in-Malaysia-CC0001?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgPjxwYXRoIGQ9Ik0yMCAxMGMwIDQuOTkzLTUuNTM5IDEwLjE5My03LjM5OSAxMS43OTlhMSAxIDAgMCAxLTEuMjAyIDBDOS41MzkgMjAuMTkzIDQgMTQuOTkzIDQgMTBhOCA4IDAgMCAxIDE2IDAiIC8+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMCIgcj0iMyIgLz48L3N2Zz4=">
+</p>
 
 </div>
+
+## 👋 About me
 
 I work on **cloud security and AI guardrails**: how to keep cloud workloads, LLM applications
 and AI coding agents safe in production. I build open-source tools for it and write about it in
 Bahasa Melayu and English.
 
-### 🚀 Featured projects
+## 🎯 Focus areas
+
+<p>
+  <img alt="Cloud security posture" src="https://img.shields.io/badge/Cloud%20security%20posture-CSPM%20%C2%B7%20ASPM-1F6FEB?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgPjxwYXRoIGQ9Im0xMC44NTIgMTkuNzcyLS4zODMuOTI0IiAvPjxwYXRoIGQ9Im0xMy4xNDggMTQuMjI4LjM4My0uOTIzIiAvPjxwYXRoIGQ9Ik0xMy4xNDggMTkuNzcyYTMgMyAwIDEgMC0yLjI5Ni01LjU0NGwtLjM4My0uOTIzIiAvPjxwYXRoIGQ9Im0xMy41MyAyMC42OTYtLjM4Mi0uOTI0YTMgMyAwIDEgMS0yLjI5Ni01LjU0NCIgLz48cGF0aCBkPSJtMTQuNzcyIDE1Ljg1Mi45MjMtLjM4MyIgLz48cGF0aCBkPSJtMTQuNzcyIDE4LjE0OC45MjMuMzgzIiAvPjxwYXRoIGQ9Ik00LjIgMTUuMWE3IDcgMCAxIDEgOS45My05Ljg1OEE3IDcgMCAwIDEgMTUuNzEgOGgxLjc5YTQuNSA0LjUgMCAwIDEgMi41IDguMiIgLz48cGF0aCBkPSJtOS4yMjggMTUuODUyLS45MjMtLjM4MyIgLz48cGF0aCBkPSJtOS4yMjggMTguMTQ4LS45MjMuMzgzIiAvPjwvc3ZnPg==">
+  <img alt="AI guardrails" src="https://img.shields.io/badge/AI%20guardrails-LLM%20security-2DA44E?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgPjxwYXRoIGQ9Ik0yMCAxM2MwIDUtMy41IDcuNS03LjY2IDguOTVhMSAxIDAgMCAxLS42Ny0uMDFDNy41IDIwLjUgNCAxOCA0IDEzVjZhMSAxIDAgMCAxIDEtMWMyIDAgNC41LTEuMiA2LjI0LTIuNzJhMS4xNyAxLjE3IDAgMCAxIDEuNTIgMEMxNC41MSAzLjgxIDE3IDUgMTkgNWExIDEgMCAwIDEgMSAxeiIgLz48cGF0aCBkPSJtOSAxMiAyIDIgNC00IiAvPjwvc3ZnPg==">
+  <img alt="Agentic AI security" src="https://img.shields.io/badge/Agentic%20AI-security-8250DF?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgPjxwYXRoIGQ9Ik0xMiA4VjRIOCIgLz48cmVjdCB3aWR0aD0iMTYiIGhlaWdodD0iMTIiIHg9IjQiIHk9IjgiIHJ4PSIyIiAvPjxwYXRoIGQ9Ik0yIDE0aDIiIC8+PHBhdGggZD0iTTIwIDE0aDIiIC8+PHBhdGggZD0iTTE1IDEzdjIiIC8+PHBhdGggZD0iTTkgMTN2MiIgLz48L3N2Zz4=">
+  <img alt="Policy as code" src="https://img.shields.io/badge/Policy--as--code-DevSecOps-BF8700?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgPjxwYXRoIGQ9Ik00IDEyLjE1VjRhMiAyIDAgMCAxIDItMmg4YTIuNCAyLjQgMCAwIDEgMS43MDYuNzA2bDMuNTg4IDMuNTg4QTIuNCAyLjQgMCAwIDEgMjAgOHYxMmEyIDIgMCAwIDEtMiAyaC0zLjM1IiAvPjxwYXRoIGQ9Ik0xNCAydjVhMSAxIDAgMCAwIDEgMWg1IiAvPjxwYXRoIGQ9Im01IDE2LTMgMyAzIDMiIC8+PHBhdGggZD0ibTkgMjIgMy0zLTMtMyIgLz48L3N2Zz4=">
+</p>
+
+## 🚀 Featured projects
 
 | Project | What it does |
 | --- | --- |
@@ -25,16 +38,9 @@ Bahasa Melayu and English.
 | [agent-code-search](https://github.com/arifbazli/agent-code-search) | Local semantic code search and call-graph tracing for AI coding agents (CLI + MCP server); code never leaves the machine. |
 | [PenTest-AI-Agent-Swarm](https://github.com/arifbazli/PenTest-AI-Agent-Swarm) | Multi-agent web pentesting for local test apps only, behind a code-enforced Safety Gateway. |
 
-All projects, with a one-line outcome for each: **[malay-tech-journal.pages.dev/en/projects](https://malay-tech-journal.pages.dev/en/projects/)**
+➡️ All projects, with a one-line outcome for each: **[malay-tech-journal.pages.dev/en/projects](https://malay-tech-journal.pages.dev/en/projects/)**
 
-### 🎯 Focus areas
-
-![CSPM / ASPM](https://img.shields.io/badge/Cloud%20security%20posture-CSPM%20·%20ASPM-1F6FEB)
-![AI guardrails](https://img.shields.io/badge/AI%20guardrails-LLM%20security-2DA44E)
-![Agentic AI security](https://img.shields.io/badge/Agentic%20AI-security-8250DF)
-![Policy as code](https://img.shields.io/badge/Policy--as--code-DevSecOps-BF8700)
-
-### 🧰 Toolbox
+## 🧰 Toolbox
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
@@ -46,3 +52,5 @@ All projects, with a one-line outcome for each: **[malay-tech-journal.pages.dev/
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white">
   <img alt="MCP" src="https://img.shields.io/badge/MCP-server-111827?style=for-the-badge&logo=modelcontextprotocol&logoColor=white">
 </p>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:8250df,50:1f6feb,100:0d1117&height=110&section=footer">
