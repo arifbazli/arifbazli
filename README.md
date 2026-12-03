@@ -14,9 +14,16 @@
 
 ## 👋 About me
 
-I work on **cloud security and AI guardrails**: how to keep cloud workloads, LLM applications
-and AI coding agents safe in production. I build open-source tools for it and write about it in
-Bahasa Melayu and English.
+I work on **security posture management** across the cloud, applications and AI: finding risky
+misconfigurations early and enforcing fixes as code, so that cloud workloads, LLM applications and
+AI coding agents stay safe in production.
+
+- ☁️ **Cloud Security Posture (CSPM)**: detect and fix cloud misconfigurations before they reach production
+- 🧩 **Application Security Posture (ASPM)**: bring code, dependency and pipeline risk together in one view
+- 🤖 **AI Security Posture (AI-SPM)**: guardrails for LLM apps and AI agents, tested against real attacks
+- 📜 **DevSecOps & Policy as Code**: turn security rules into CI gates that block risky changes before merge
+
+I build open-source tools for this and write about it in Bahasa Melayu and English.
 
 ## 🎯 Focus areas
 
