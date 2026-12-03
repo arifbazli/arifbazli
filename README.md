@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Arif Bazli" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8250df&height=200&section=header&text=Arif%20Bazli&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Cloud%20security%20%C2%B7%20AI%20guardrails%20%C2%B7%20Agentic%20AI%20security&descSize=18&descAlignY=58&animation=fadeIn">
+<img width="100%" alt="Arif Bazli" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8250df&height=200&section=header&text=Arif%20Bazli&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Cloud%20Posture%20%C2%B7%20AppSec%20%C2%B7%20AI%20Sec%20%C2%B7%20DevSecOps&descSize=18&descAlignY=58&animation=fadeIn">
 
 <a href="https://github.com/arifbazli"><img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Keeping+cloud+workloads+safe+in+production;Guardrails+for+LLM+apps+and+AI+coding+agents;Open-source+tools+%C2%B7+writing+in+Malay+%26+English"></a>
 
