@@ -36,11 +36,13 @@ All projects, with a one-line outcome for each: **[malay-tech-journal.pages.dev/
 
 ### 🧰 Toolbox
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![OPA](https://img.shields.io/badge/OPA-Rego-7D9199?logo=openpolicyagent&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-server-111827)
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+  <img alt="OPA / Rego" src="https://img.shields.io/badge/OPA-Rego-7D9199?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgdmlld0JveD0iMTYuNjIgLTEuNjMgMzk1LjUxIDQzNS43NiI+PHN0eWxlPnN2ZyB7ZW5hYmxlLWJhY2tncm91bmQ6bmV3IDAgMCA0MzIgNDM0fTwvc3R5bGU+PGcgZmlsbD0iI2ZmZiI+PHBhdGggZD0iTTcxLjEgMjE0LjVjNy41LTI2LjcgMjAuOS01MC4xIDM4LjQtNjguOC01LjktNC40LTI5LjMtMjIuNi0zMC40LTM2LjlDNzcuNSA4NS40IDEwMC45IDYuNyAxMDAuOSA2LjdTMzAuMiA5Mi44IDI1LjMgMTI3LjZjLTMuOSAyNy4zIDQwLjggODEuNSA0NS41IDg3di0uMWguM3ptMjg3LjgtMS40di4yYzAgLjEuMS4yLjEuMyA3LjgtOS40IDQ4LjMtNTkuOSA0NC42LTg2QzM5OC43IDkyLjggMzI4IDYuNyAzMjggNi43czIzLjQgNzguNyAyMS43IDEwMi4xYy0xIDEzLjctMjIuMyAzMC44LTI5LjQgMzYuMiAxNy41IDE4LjUgMzAuOSA0MS43IDM4LjYgNjguMXoiIG9wYWNpdHk9Ii42NCIvPjxwYXRoIGQ9Ik0zNTguOSAyMTMuM3YtLjJjLTcuNi0yNi40LTIxLjEtNDkuNi0zOC42LTY4LjEtMjcuNS0yOS02NC45LTQ2LjQtMTA1LjItNDYuNHY5M2guMWM5LjkuMSAxNy45IDguMiAxNy45IDE4LjEgMCAxLjItLjEgMi4zLS4zIDMuNC0xLjYgOC4zLTguOCAxNC42LTE3LjYgMTQuN2gtLjN2MzQuNWwtLjIgMTYzLjRoMy41czM4LTU1IDU4LjUtNzAuN2MyNC0xOC40IDgyLjItNDEuMiA4Mi4yLTQxLjJ2LTk5LjRsLjMtLjFjLS4xLS4yLS4xLS41LS4yLS43IDAtLjEtLjEtLjItLjEtLjN6IiBvcGFjaXR5PSIuODUiLz48cGF0aCBkPSJNMjE0LjkgMjYyLjN2LTM0LjVjLTguMy0uMS0xNS4yLTUuNy0xNy4zLTEzLjMtLjQtMS41LS43LTMuMS0uNy00LjggMC0xMCA4LjEtMTguMSAxOC4xLTE4LjFoLjFWOTguOWMtNDAuNSAwLTc4IDE3LjUtMTA1LjUgNDYuOC0xNy41IDE4LjYtMzAuOSA0Mi4xLTM4LjQgNjguOGgtLjN2MTAwLjdzNTguMiAyMi44IDgyLjIgNDEuMmMxOS45IDE1LjMgNTguMyA2OS40IDU4LjMgNjkuNGgzLjZ2LS4xaC0uMmwuMS0xNjMuNHoiIG9wYWNpdHk9Ii43NSIvPjwvZz48L3N2Zz4=&logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img alt="Terraform" src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white">
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-server-111827?style=for-the-badge&logo=modelcontextprotocol&logoColor=white">
+</p>
