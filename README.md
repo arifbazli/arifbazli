@@ -39,7 +39,7 @@ I build open-source tools for this and write about it in Bahasa Melayu and Engli
 | Project | What it does |
 | --- | --- |
 | [agent-warden](https://github.com/arifbazli/agent-warden) | Puts AI coding agents (Claude Code, Copilot CLI, Pi) behind a deterministic Rust gate: every shell command and file write is policy-checked before it runs and re-verified after, with a tamper-evident audit log. |
-| [agent-pentest](https://github.com/arifbazli/agent-pentest) | Blocks dangerous tool calls from AI coding agents (pi, Copilot CLI, Claude Code): every shell command is parsed into a bash AST and policy-checked before it runs, and tool output is scanned for prompt injection; 0.96 held-out recall, zero false positives. |
+| [agent-pentest](https://github.com/arifbazli/agent-pentest) | Red-teams the guardrails of AI coding agents (pi, Copilot CLI, Claude Code): catches prompt injection hidden in tool output and files, and scores every guard with held-out tests, 11 mutation fuzzers and a zero-egress sandbox (0.96 held-out recall, zero false positives). |
 | [rogue-agent-lab](https://github.com/arifbazli/rogue-agent-lab) | Red-teams an LLM chatbot and agent, then retests each defence with evidence; a CI gate fails any leak or forbidden tool call. |
 | [iac-security-gate-lab](https://github.com/arifbazli/iac-security-gate-lab) | Terraform for AWS and Azure must pass a tfsec security gate before it is applied, only ever to local emulators; CI proves the gate blocks HIGH/CRITICAL misconfigs. |
 | [AI-Agent-Guardrails-Hub](https://github.com/arifbazli/AI-Agent-Guardrails-Hub) | Stops risky CI/CD pipeline changes and coding-agent actions before they merge, with OPA policy-as-code rules tested on every PR. |
